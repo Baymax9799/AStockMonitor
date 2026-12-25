@@ -1,10 +1,10 @@
 {
-    "version":  "1.1.0",
-    "notes":  "修复了一些已知Bug",
-    "package":  "https://github.com/Baymax9799/AStockMonitor/releases/latest/download/AStockMonitor.zip",
-    "sha256":  "8589bfdfcba164c672e129f05fac8466769538aefdeeaa05f3e6e5fbefa3c1aa",
-    "size":  47001148,
-    "package_mirrors":  [
-                            "https://gh-proxy.com/https://github.com/Baymax9799/AStockMonitor/releases/latest/download/AStockMonitor.zip"
-                        ]
+  "version": "1.1.0",
+  "notes": "情绪评分改为百分制，引入跌停/分化封顶，避免分化行情误报亢奋\n情绪卡与指数卡接入成交额、较昨日放缩量、量价配合、分时量柱\n开盘前新增“竞价中”状态，不输出失真情绪分与封板率\n盘口状态升级为五档短标签：资金做多/承接分歧/承接弱/破位走弱/异动风险\n龙头榜五步筛选、自选高亮、一键加自选\n行情备用源与限流冷却提示\n修复了一些已知Bug",
+  "package": "https://github.com/Baymax9799/AStockMonitor/releases/latest/download/AStockMonitor.zip",
+  "sha256": "8589bfdfcba164c672e129f05fac8466769538aefdeeaa05f3e6e5fbefa3c1aa",
+  "size": 47001148,
+  "package_mirrors": [
+    "https://gh-proxy.com/https://github.com/Baymax9799/AStockMonitor/releases/latest/download/AStockMonitor.zip"
+  ]
 }
