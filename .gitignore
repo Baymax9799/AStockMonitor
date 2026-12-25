@@ -1,0 +1,16 @@
+﻿# 本仓库只放发布物，源码一律不入库
+*.py
+*.pyx
+*.pyd
+*.ps1
+*.js
+*.ts
+*.pem
+*.key
+tools/
+astock/
+cloudflare/
+static/
+tests/
+docs/*.md
+tmp*/
