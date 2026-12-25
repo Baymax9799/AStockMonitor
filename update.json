@@ -1,9 +1,9 @@
 {
-    "version":  "1.1.1",
+    "version":  "1.1.0",
     "notes":  "修复了一些已知Bug",
     "package":  "https://github.com/Baymax9799/AStockMonitor/releases/latest/download/AStockMonitor.zip",
-    "sha256":  "9e82993c1b01f151101a8f27ba0d9ff2ee88b655f1aac7549179bb25f5f0f075",
-    "size":  46999842,
+    "sha256":  "8589bfdfcba164c672e129f05fac8466769538aefdeeaa05f3e6e5fbefa3c1aa",
+    "size":  47001148,
     "package_mirrors":  [
                             "https://gh-proxy.com/https://github.com/Baymax9799/AStockMonitor/releases/latest/download/AStockMonitor.zip"
                         ]
